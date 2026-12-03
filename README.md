@@ -95,7 +95,7 @@ I’m also actively learning more about **Cybersecurity, Penetration Testing, an
 - [Portfolio_Site](https://github.com/Hassaanabid55/Portfolio_Site): personal portfolio (Next.js)
 
 **Bots**
-- [disc_music_bot](https://github.com/Hassaanabid55/disc_music_bot): Discord bot that plays YouTube and Spotify tracks and auto-deletes messages in chosen channels (Python)
+- [Disc_Media_Bot](https://github.com/Hassaanabid55/Disc_Media_Bot): Discord bot that plays YouTube and Spotify tracks and auto-deletes messages in chosen channels (Python)
 
 **Flutter**
 - [quiz_app](https://github.com/Hassaanabid55/quiz_app) · [expense_tracker](https://github.com/Hassaanabid55/expense_tracker) · [meals](https://github.com/Hassaanabid55/meals) · [dice_roller](https://github.com/Hassaanabid55/dice_roller)
