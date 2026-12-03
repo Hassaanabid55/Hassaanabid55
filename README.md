@@ -82,6 +82,26 @@ I’m also actively learning more about **Cybersecurity, Penetration Testing, an
 
 ---
 
+## Projects
+
+**Systems & Networking**
+- [radius-parser](https://github.com/Hassaanabid55/radius-parser): multithreaded RADIUS accounting packet parser for telecom-grade traffic (C++, libpcap)
+- [radius-parser-go](https://github.com/Hassaanabid55/radius-parser-go): RADIUS accounting parser in Go with session tracking, CGNAT lookups and RabbitMQ events
+- [Blockchain_Go](https://github.com/Hassaanabid55/Blockchain_Go): blockchain implementation in Go with proof of work, wallets and networking
+
+**Web**
+- [family_tree](https://github.com/Hassaanabid55/family_tree): family tree web app, made in memory of Muhammad Yusuf
+- [CRM_Site](https://github.com/Hassaanabid55/CRM_Site): responsive CRM website (React, TypeScript, Tailwind CSS)
+- [Portfolio_Site](https://github.com/Hassaanabid55/Portfolio_Site): personal portfolio (Next.js)
+
+**Bots**
+- [disc_music_bot](https://github.com/Hassaanabid55/disc_music_bot): Discord bot that plays YouTube and Spotify tracks and auto-deletes messages in chosen channels (Python)
+
+**Flutter**
+- [quiz_app](https://github.com/Hassaanabid55/quiz_app) · [expense_tracker](https://github.com/Hassaanabid55/expense_tracker) · [meals](https://github.com/Hassaanabid55/meals) · [dice_roller](https://github.com/Hassaanabid55/dice_roller)
+
+---
+
 ## Github Stats  
 <table><tr><td valign="top" width="50%">
 
